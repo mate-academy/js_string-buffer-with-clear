@@ -30,7 +30,6 @@ test('Clear works', () => {
 
   expect(buffer())
     .toBe('Simple string is buffered');
-
   buffer.clear();
 
   expect(buffer())
@@ -119,6 +118,7 @@ test('Many calls of buffer() along with buffer.clear()', () => {
 
   expect(buffer())
     .toBe('asdfaasdfa');
+
   buffer('asdfa');
   buffer('asdfa');
 
